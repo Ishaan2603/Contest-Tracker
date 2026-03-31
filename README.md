@@ -2,7 +2,7 @@
 
 ### Contest Tracker Application
 
-This is a NextJs stack application that tracks competitive programming contests from Codeforces, CodeChef, and LeetCode. The application allows users to view upcoming and past contests, filter contests by platform, bookmark contests, and view solution links for past contests.
+This is a NextJs stack application that tracks competitive programming contests from Codeforces, CodeChef, and LeetCode. The application allows users to view upcoming and past contests, filter contests by platform, bookmark contests, and view solution links for past contests..
 
 #### Features
 
